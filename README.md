@@ -4,7 +4,7 @@
 
 Official public connector, agent manifests, and documentation for the **KelvinLab Lighting MCP** server at [`https://kelvinlab.org/mcp`](https://kelvinlab.org/mcp).
 
-Connect any MCP compatible assistant to search, compare, and audit **301 verified European LED light bulbs** (**294 registered in EU EPREL**, **286 unique EAN barcodes**, and **15 IKEA article numbers**) with calibrated room previews, official EU EPREL lab metrics, dynamic SVG comparison cards, and an interactive MCP App viewer.
+Connect any MCP compatible assistant to search, compare, and audit **334 verified European LED light bulbs** (**327 registered in EU EPREL**, **286 unique EAN barcodes**, and **48 IKEA article numbers**) with calibrated room previews, official EU EPREL lab metrics, dynamic SVG comparison cards, and an interactive MCP App viewer.
 
 * Zero API key or signup required
 * All 7 tools are read only and idempotent
@@ -34,7 +34,7 @@ Or use the included [`.mcp.json`](./.mcp.json), [`.cursor-plugin/plugin.json`](.
 | --- | --- |
 | `recommend_bulbs` | Recommend top 3 verified EU LED bulbs for a room, fixture, priority, and country. |
 | `compare_bulbs` | Compare any two bulbs with full photometric deltas and a dynamic SVG visual comparison card. |
-| `search_bulbs` | Filter all 301 verified EU bulbs by socket, Kelvin, lumens, CRI, dimmability, brand, or EAN (limit capped at 20). |
+| `search_bulbs` | Filter all 334 verified EU bulbs by socket, Kelvin, lumens, CRI, dimmability, brand, or EAN (limit capped at 20). |
 | `check_bulb_fit` | Verify physical bulb dimensions (`lengthMm`, `diameterMm`) against lampshade clearance. |
 | `get_bulb_details` | Look up full EU EPREL photometric dossier and flicker audit by bulb id, EAN, EPREL id, or Amazon ASIN. |
 | `find_replacement_bulb` | Convert old incandescent or halogen watts into top 3 LED upgrades with yearly savings estimates. |

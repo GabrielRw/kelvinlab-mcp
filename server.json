@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.kelvinlab/incandescence-lighting-mcp",
   "title": "KelvinLab Lighting",
-  "description": "Compare 301 EU LED light bulbs with EPREL lab data, SVG cards, and an interactive MCP App.",
+  "description": "Compare 334 EU LED light bulbs with EPREL lab data, SVG cards, and an interactive MCP App.",
   "version": "2.0.0",
   "websiteUrl": "https://kelvinlab.org/en/mcp/",
   "repository": {

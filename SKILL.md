@@ -1,6 +1,6 @@
 ---
 name: incandescence-lighting
-description: Search, compare, audit, and recommend 301 verified EU LED light bulbs with calibrated room previews, official EU EPREL data, EAN barcodes, flicker metrics, and an interactive MCP App viewer via https://kelvinlab.org/mcp.
+description: Search, compare, audit, and recommend 334 verified EU LED light bulbs with calibrated room previews, official EU EPREL data, EAN barcodes, flicker metrics, and an interactive MCP App viewer via https://kelvinlab.org/mcp.
 ---
 
 # KelvinLab Lighting MCP
@@ -13,7 +13,7 @@ Connect to the free Streamable HTTP MCP server at `https://kelvinlab.org/mcp` (n
 | --- | --- |
 | `recommend_bulbs` | Recommend top 3 verified EU LED bulbs for a room, fixture, priority, and country. |
 | `compare_bulbs` | Compare any two bulbs with full photometric deltas and a dynamic SVG visual comparison card. |
-| `search_bulbs` | Filter all 301 verified EU bulbs by socket, Kelvin, lumens, CRI, dimmability, brand, or EAN (limit capped at 20). |
+| `search_bulbs` | Filter all 334 verified EU bulbs by socket, Kelvin, lumens, CRI, dimmability, brand, or EAN (limit capped at 20). |
 | `check_bulb_fit` | Verify physical bulb dimensions (`lengthMm`, `diameterMm`) against lampshade clearance. |
 | `get_bulb_details` | Look up full EU EPREL photometric dossier and flicker audit by bulb id, EAN, EPREL id, or Amazon ASIN. |
 | `find_replacement_bulb` | Convert old incandescent or halogen watts into top 3 LED upgrades with yearly savings estimates. |
