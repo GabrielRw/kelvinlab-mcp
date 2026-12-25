@@ -50,6 +50,15 @@ Every tool sets `annotations: { readOnlyHint: true, idempotentHint: true, openWo
 * Per bulb dossier template: `kelvinlab://bulb/{id}`
 * Prompts: `choose_room_bulb`, `audit_bulb_by_ean`, `compare_two_bulbs`
 
+## Glama Connector
+
+[![KelvinLab MCP connector](https://glama.ai/mcp/connectors/org.kelvinlab/incandescence-lighting-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/org.kelvinlab/incandescence-lighting-mcp)
+
+Visit the [KelvinLab MCP connector listing on Glama](https://glama.ai/mcp/connectors/org.kelvinlab/incandescence-lighting-mcp) to:
+
+* browse all available tools and check the quality score
+* test the live endpoint online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Dynamic SVG Comparison Cards
 
 Embed live CDN cached `1200x630` photometric comparison cards directly in Markdown, web apps, or chat responses:
