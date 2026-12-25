@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kelvinlab": {
+      "type": "http",
+      "url": "https://kelvinlab.org/mcp"
+    }
+  }
+}

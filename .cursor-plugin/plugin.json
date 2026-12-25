@@ -1,0 +1,9 @@
+{
+  "name": "kelvinlab-lighting",
+  "version": "2.0.0",
+  "description": "Compare 301 EU LED light bulbs with EPREL lab data, SVG cards, and an interactive MCP App.",
+  "homepage": "https://kelvinlab.org/en/mcp/",
+  "repository": "https://github.com/GabrielRw/kelvinlab-mcp",
+  "license": "MIT",
+  "mcpServers": "../.mcp.json"
+}
