@@ -1,6 +1,6 @@
 # KelvinLab Lighting MCP
 
-![Philips WarmGlow vs IKEA Solhetta comparison card](https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27)
+![Philips WarmGlow 2700K vs IKEA Solhetta 4000K comparison card](https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27-806-4000k)
 
 Official public connector, agent manifests, and documentation for the **KelvinLab Lighting MCP** server at [`https://kelvinlab.org/mcp`](https://kelvinlab.org/mcp).
 
@@ -64,7 +64,7 @@ Visit the [KelvinLab MCP connector listing on Glama](https://glama.ai/mcp/connec
 Embed live CDN cached `1200x630` photometric comparison cards directly in Markdown, web apps, or chat responses:
 
 ```text
-https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27
+https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27-806-4000k
 ```
 
 ## Links and Discovery

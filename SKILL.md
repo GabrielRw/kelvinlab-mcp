@@ -30,7 +30,7 @@ Connect to the free Streamable HTTP MCP server at `https://kelvinlab.org/mcp` (n
 ## Discovery Endpoints
 
 * Human install guide: `https://kelvinlab.org/en/mcp/`
-* Dynamic SVG comparison cards: `https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27`
+* Dynamic SVG comparison cards: `https://kelvinlab.org/api/visual/compare?left=philips-warmglow&right=ikea-solhetta-e27-806-4000k`
 * MCP manifest: `https://kelvinlab.org/.well-known/mcp.json`
 * OpenAPI 3.1: `https://kelvinlab.org/openapi.json`
 * LLM reference: `https://kelvinlab.org/llms.txt` and `https://kelvinlab.org/llms-full.txt`
