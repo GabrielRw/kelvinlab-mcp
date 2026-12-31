@@ -9,7 +9,7 @@ Connect any MCP compatible assistant to search, compare, and audit **334 verifie
 * Zero API key or signup required
 * All 7 tools are read only and idempotent
 * Returns `kelvinlab.org` preview links (`?src=mcp`) alongside verified lab specs
-* Built on Streamable HTTP (`v2.0.0`) with SEP 1865 MCP App UI (`ui://kelvinlab/viewer.html`)
+* Built on Streamable HTTP (`v2.0.1`) with SEP 1865 MCP App UI (`ui://kelvinlab/viewer.html`)
 
 ## Connect
 

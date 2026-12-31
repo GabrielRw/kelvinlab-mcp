@@ -3,7 +3,7 @@
   "name": "org.kelvinlab/incandescence-lighting-mcp",
   "title": "KelvinLab Lighting",
   "description": "Compare 334 EU LED light bulbs with EPREL lab data, SVG cards, and an interactive MCP App.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "websiteUrl": "https://kelvinlab.org/en/mcp/",
   "repository": {
     "url": "https://github.com/GabrielRw/kelvinlab-mcp",
